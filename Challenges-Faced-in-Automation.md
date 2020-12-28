@@ -1,1 +1,1 @@
-1. Taking screenshot in other then png format using TakesScreenshot Interface, results in overlay of picture other than normal mode.
+1. Taking screenshot in formats other then .png using TakesScreenshot Interface, results in overlay of picture other than normal mode.
