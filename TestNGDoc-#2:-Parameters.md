@@ -1,3 +1,8 @@
+Parameters can be use inside Suite as Global Parameter; 
+Inside Test which is specific to Test; 
+Inside Class which is specific to Class;
+Parameter with same name given in Suite, Test, Class- will update with Parameter Data given in class.
+
 `<?xml version="1.0" encoding="UTF-8"?>`
 
 `<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">`
